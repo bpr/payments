@@ -1,0 +1,15 @@
+[package]
+name = "payments"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "payments"
+path = "src/main.rs"
+
+[dependencies]
+ahash = "0.8"
+csv = "1.1.6"
+rust_decimal = "1.23.1"
+rust_decimal_macros = "1.23.1"
+serde = { version = "1.0.137", features = ["derive"] }
